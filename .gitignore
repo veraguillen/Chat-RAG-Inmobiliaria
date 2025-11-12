@@ -1,0 +1,250 @@
+# ===== PYTHON =====
+PLANTILLAS_PORTAFOLIO.md
+ANALISIS_PROYECTO_PORTAFOLIO.md
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# ===== VIRTUAL ENVIRONMENTS =====
+.venv
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+.DS_Store
+.AppleDouble
+.LSOverride
+*.code-workspace
+
+# ===== ENVIRONMENT & SECRETS =====
+.env
+.env.local
+.env.*.local
+.env.development
+.env.production
+.env.test
+*.pem
+*.key
+*.p12
+*.pfx
+secrets/
+credentials/
+
+# ===== PYTEST & TESTING =====
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+pytest.ini
+.pytest_tmp/
+test-results/
+coverage.xml
+
+# ===== LOGS =====
+logs/
+*.log
+*.logs
+app.log
+debug.log
+error.log
+
+# ===== DATABASE =====
+*.db
+*.sqlite
+*.sqlite3
+*.postgres
+pgdata/
+data/
+backups/
+migrations/versions/__pycache__/
+
+# ===== CACHE =====
+.cache/
+*.cache
+__cache__/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+
+# ===== LINTING & FORMATTING =====
+.flake8
+.pylintrc
+.black
+isort.cfg
+.isort.cfg
+
+# ===== TEMPORARY FILES =====
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+.~*
+.DS_Store
+Thumbs.db
+
+# ===== STATIC FILES & UPLOADS =====
+static/
+media/
+uploads/
+temp/
+tmp/
+
+# ===== NODE & FRONTEND (si hay React) =====
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+build/
+.npm
+.eslintcache
+package-lock.json
+
+# ===== DOCKER =====
+docker-compose.override.yml
+.dockerignore
+docker-build/
+
+# ===== VSCODE & SETTINGS =====
+.vscode/settings.json
+.vscode/extensions.json
+.vscode/launch.json
+.vscode/tasks.json
+
+# ===== JETBRAINS IDEs =====
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# ===== SYSTEM FILES =====
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+desktop.ini
+
+# ===== AZURE & CLOUD =====
+.azure/
+.azure-cli/
+azure_credentials.json
+local.settings.json
+
+# ===== ALEMBIC (Database Migrations) =====
+alembic/versions/__pycache__/
+
+# ===== WATCHDOG DEBUG =====
+debug_watch.py
+
+# ===== PYTEST TEMP =====
+.pytest_tmp/
+test_simple_chat.py  # Script de prueba temporal
+
+# ===== NOTEBOOKS (Jupyter) =====
+.ipynb_checkpoints/
+*.ipynb
+
+# ===== COVERAGE REPORTS =====
+.coverage*
+htmlcov/
+coverage/
+*.cover
+
+# ===== OS SPECIFIC =====
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.AppleDouble
+.LSOverride
+*.swp
+
+# Linux
+*~
+.directory
+
+# ===== EDITORCONFIG =====
+.editorconfig
+
+# ===== BANDIT (Security) =====
+.bandit
+
+# ===== PROJECT SPECIFIC =====
+# Archivos de configuración local
+local_config.py
+dev_settings.py
+
+# Datos de prueba
+test_data/
+fixtures/
+
+# PDFs y documentos generados
+*.pdf
+*.docx
+
+# Reportes de análisis
+reports/
+analysis_results/
+
+# ===== CI/CD =====
+.github/workflows/temp/
+.gitlab-ci.yml.bak
+
+# ===== IGNORAR PERO MANTENER ESTRUCTURA =====
+# Nota: Para mantener directorios vacíos, agregar .gitkeep dentro
+# Ejemplo: 
+# - logs/.gitkeep
+# - uploads/.gitkeep
+# - data/.gitkeep
+
+# ===== EXCEPCIONES (archivos que SÍ queremos trackear) =====
+!.github/
+!.gitkeep
+!requirements.txt
+!.env.example
+!README.md
+!CONTRIBUTING.md
